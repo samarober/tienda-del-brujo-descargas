@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guía de Tienda del Brujo</title>
+<meta name="description" content="Todas las recetas, dónde está cada ingrediente, qué hace cada criatura, las estaciones y los controles.">
+<link rel="canonical" href="https://samarober.github.io/tienda-del-brujo-descargas/guia.html">
+<link rel="alternate" hreflang="es" href="https://samarober.github.io/tienda-del-brujo-descargas/guia.html">
+<link rel="alternate" hreflang="en" href="https://samarober.github.io/tienda-del-brujo-descargas/en/guide.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Guía de Tienda del Brujo">
+<meta property="og:description" content="Todas las recetas, dónde está cada ingrediente, qué hace cada criatura, las estaciones y los controles.">
+<meta property="og:url" content="https://samarober.github.io/tienda-del-brujo-descargas/guia.html">
+<meta property="og:image" content="https://samarober.github.io/tienda-del-brujo-descargas/compartir_es.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#43292b">
+<link rel="icon" href="icono.png">
+<link rel="preload" href="fuente.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="estilo.css?v=7d8db5e0">
+</head>
+<body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="barra">
+	<nav aria-label="Páginas">
+		<a href="index.html">El juego</a>
+		<a href="guia.html">Guía</a>
+		<a href="novedades.html">Novedades</a>
+		<a href="index.html#instalar">Instalar</a>
+		<a class="idioma" href="en/guide.html" hreflang="en" lang="en">English</a>
+	</nav>
+</header>
+<main id="contenido">
+<div class="ancho pagina">
+	<h1>Guía del juego</h1>
+	<p>Se actualiza con cada versión. Esta es para la 0.2.0. Aquí salen todas las recetas. Si prefieres descubrirlas jugando, ve directamente a los controles.</p>
+	<ul class="indice">
+		<li><a href="#pociones">Pociones</a></li>
+		<li><a href="#ingredientes">Ingredientes</a></li>
+		<li><a href="#criaturas">Criaturas</a></li>
+		<li><a href="#estaciones">Estaciones</a></li>
+		<li><a href="#lugares">Los alrededores</a></li>
+		<li><a href="#controles">Controles</a></li>
+	</ul>
+
+	<section class="tablero hoja" id="pociones">
+		<h2>Pociones</h2>
+		<p>El precio es el de partida: sube si remueves a tiempo y cambia con la estación.</p>
+		<div class="tabla" tabindex="0" role="region" aria-label="Pociones">
+		<table>
+			<thead><tr><th scope="col">Poción</th><th scope="col">Lleva</th><th scope="col" class="n">Precio</th><th scope="col" class="n">Cocción</th><th scope="col" class="n">Cuesta aprenderla</th><th scope="col">Antes necesitas</th></tr></thead>
+			<tbody>
+			<tr>
+				<th scope="row"><img src="arte/ico_curativa.png" alt="" width="32" height="32">Poción curativa</th>
+				<td class="lleva"><span title="Seta parda"><img src="arte/ico_seta.png" alt="Seta parda" width="32" height="32">×1</span> <span title="Raíz roja"><img src="arte/ico_raiz.png" alt="Raíz roja" width="32" height="32">×1</span> </td>
+				<td class="n">12</td>
+				<td class="n">8 s</td>
+				<td class="n">Ya la sabes</td>
+				<td></td>
+			</tr>
+			<tr>
+				<th scope="row"><img src="arte/ico_vigor.png" alt="" width="32" height="32">Poción de vigor</th>
+				<td class="lleva"><span title="Raíz roja"><img src="arte/ico_raiz.png" alt="Raíz roja" width="32" height="32">×1</span> <span title="Flor azul"><img src="arte/ico_flor.png" alt="Flor azul" width="32" height="32">×1</span> </td>
+				<td class="n">20</td>
+				<td class="n">12 s</td>
+				<td class="n">60</td>
+				<td></td>
+			</tr>
+			<tr>
+				<th scope="row"><img src="arte/ico_luz.png" alt="" width="32" height="32">Poción de luz</th>
+				<td class="lleva"><span title="Seta parda"><img src="arte/ico_seta.png" alt="Seta parda" width="32" height="32">×1</span> <span title="Cristal"><img src="arte/ico_cristal.png" alt="Cristal" width="32" height="32">×1</span> </td>
+				<td class="n">22</td>
+				<td class="n">14 s</td>
+				<td class="n">200</td>
+				<td></td>
+			</tr>
+			<tr>
+				<th scope="row"><img src="arte/ico_sueno.png" alt="" width="32" height="32">Poción de sueño</th>
+				<td class="lleva"><span title="Flor azul"><img src="arte/ico_flor.png" alt="Flor azul" width="32" height="32">×1</span> <span title="Hierba de luna"><img src="arte/ico_luna.png" alt="Hierba de luna" width="32" height="32">×2</span> </td>
+				<td class="n">58</td>
+				<td class="n">18 s</td>
+				<td class="n">520</td>
+				<td></td>
+			</tr>
+			<tr>
+				<th scope="row"><img src="arte/ico_valor.png" alt="" width="32" height="32">Poción de valor</th>
+				<td class="lleva"><span title="Raíz roja"><img src="arte/ico_raiz.png" alt="Raíz roja" width="32" height="32">×1</span> <span title="Mora"><img src="arte/ico_mora.png" alt="Mora" width="32" height="32">×2</span> </td>
+				<td class="n">70</td>
+				<td class="n">20 s</td>
+				<td class="n">800</td>
+				<td></td>
+			</tr>
+			<tr>
+				<th scope="row"><img src="arte/ico_suerte.png" alt="" width="32" height="32">Poción de suerte</th>
+				<td class="lleva"><span title="Flor azul"><img src="arte/ico_flor.png" alt="Flor azul" width="32" height="32">×1</span> <span title="Mora"><img src="arte/ico_mora.png" alt="Mora" width="32" height="32">×1</span> <span title="Rocío del alba"><img src="arte/ico_rocio.png" alt="Rocío del alba" width="32" height="32">×1</span> </td>
+				<td class="n">88</td>
+				<td class="n">22 s</td>
+				<td class="n">1.200</td>
+				<td></td>
+			</tr>
+			<tr>
+				<th scope="row"><img src="arte/ico_invisible.png" alt="" width="32" height="32">Poción invisible</th>
+				<td class="lleva"><span title="Cristal"><img src="arte/ico_cristal.png" alt="Cristal" width="32" height="32">×1</span> <span title="Hierba de luna"><img src="arte/ico_luna.png" alt="Hierba de luna" width="32" height="32">×1</span> <span title="Rocío del alba"><img src="arte/ico_rocio.png" alt="Rocío del alba" width="32" height="32">×2</span> </td>
+				<td class="n">118</td>
+				<td class="n">26 s</td>
+				<td class="n">1.700</td>
+				<td></td>
+			</tr>
+			<tr>
+				<th scope="row"><img src="arte/ico_abrigo.png" alt="" width="32" height="32">Poción de abrigo</th>
+				<td class="lleva"><span title="Seta parda"><img src="arte/ico_seta.png" alt="Seta parda" width="32" height="32">×1</span> <span title="Calabaza"><img src="arte/ico_calabaza.png" alt="Calabaza" width="32" height="32">×2</span> </td>
+				<td class="n">80</td>
+				<td class="n">21 s</td>
+				<td class="n">950</td>
+				<td>El huerto</td>
+			</tr>
+			<tr>
+				<th scope="row"><img src="arte/ico_amor.png" alt="" width="32" height="32">Poción de amor</th>
+				<td class="lleva"><span title="Flor azul"><img src="arte/ico_flor.png" alt="Flor azul" width="32" height="32">×1</span> <span title="Mora"><img src="arte/ico_mora.png" alt="Mora" width="32" height="32">×1</span> <span title="Mandrágora"><img src="arte/ico_mandragora.png" alt="Mandrágora" width="32" height="32">×1</span> </td>
+				<td class="n">145</td>
+				<td class="n">28 s</td>
+				<td class="n">2.300</td>
+				<td>El huerto</td>
+			</tr>
+			<tr>
+				<th scope="row"><img src="arte/ico_labia.png" alt="" width="32" height="32">Poción de labia</th>
+				<td class="lleva"><span title="Flor azul"><img src="arte/ico_flor.png" alt="Flor azul" width="32" height="32">×1</span> <span title="Miel"><img src="arte/ico_miel.png" alt="Miel" width="32" height="32">×2</span> </td>
+				<td class="n">130</td>
+				<td class="n">24 s</td>
+				<td class="n">1.900</td>
+				<td>Colmena</td>
+			</tr>
+			<tr>
+				<th scope="row"><img src="arte/ico_juventud.png" alt="" width="32" height="32">Poción de juventud</th>
+				<td class="lleva"><span title="Hierba de luna"><img src="arte/ico_luna.png" alt="Hierba de luna" width="32" height="32">×1</span> <span title="Manzana dorada"><img src="arte/ico_manzana.png" alt="Manzana dorada" width="32" height="32">×2</span> </td>
+				<td class="n">155</td>
+				<td class="n">26 s</td>
+				<td class="n">2.800</td>
+				<td>Manzano dorado</td>
+			</tr>
+			<tr>
+				<th scope="row"><img src="arte/ico_buceo.png" alt="" width="32" height="32">Poción de buceo</th>
+				<td class="lleva"><span title="Rocío del alba"><img src="arte/ico_rocio.png" alt="Rocío del alba" width="32" height="32">×1</span> <span title="Escama de carpa"><img src="arte/ico_escama.png" alt="Escama de carpa" width="32" height="32">×2</span> </td>
+				<td class="n">185</td>
+				<td class="n">28 s</td>
+				<td class="n">4.000</td>
+				<td>Estanque de carpas</td>
+			</tr>
+			<tr>
+				<th scope="row"><img src="arte/ico_vuelo.png" alt="" width="32" height="32">Poción de vuelo</th>
+				<td class="lleva"><span title="Cristal"><img src="arte/ico_cristal.png" alt="Cristal" width="32" height="32">×1</span> <span title="Miel"><img src="arte/ico_miel.png" alt="Miel" width="32" height="32">×1</span> <span title="Lana de nube"><img src="arte/ico_lana.png" alt="Lana de nube" width="32" height="32">×2</span> </td>
+				<td class="n">250</td>
+				<td class="n">32 s</td>
+				<td class="n">6.800</td>
+				<td>Oveja nube</td>
+			</tr>
+			<tr>
+				<th scope="row"><img src="arte/ico_arcana.png" alt="" width="32" height="32">Poción arcana</th>
+				<td class="lleva"><span title="Rocío del alba"><img src="arte/ico_rocio.png" alt="Rocío del alba" width="32" height="32">×1</span> <span title="Esencia"><img src="arte/ico_esencia.png" alt="Esencia" width="32" height="32">×3</span> </td>
+				<td class="n">170</td>
+				<td class="n">26 s</td>
+				<td class="n">1.500</td>
+				<td>La gruta</td>
+			</tr>
+			
+			</tbody>
+		</table>
+		</div>
+	</section>
+
+	<section class="tablero hoja" id="ingredientes">
+		<h2>Ingredientes</h2>
+		<ul class="fichas">
+			<li><img src="arte/ico_seta.png" alt="" width="48" height="48"><div><strong>Seta parda</strong>El bosque.</div></li>
+			<li><img src="arte/ico_raiz.png" alt="" width="48" height="48"><div><strong>Raíz roja</strong>El bosque. El huerto (otoño, invierno).</div></li>
+			<li><img src="arte/ico_flor.png" alt="" width="48" height="48"><div><strong>Flor azul</strong>El bosque. El huerto (primavera, verano).</div></li>
+			<li><img src="arte/ico_cristal.png" alt="" width="48" height="48"><div><strong>Cristal</strong>El bosque.</div></li>
+			<li><img src="arte/ico_luna.png" alt="" width="48" height="48"><div><strong>Hierba de luna</strong>El bosque, desde las 18:00. El huerto (invierno, primavera).</div></li>
+			<li><img src="arte/ico_mora.png" alt="" width="48" height="48"><div><strong>Mora</strong>El bosque. El huerto (verano, otoño).</div></li>
+			<li><img src="arte/ico_rocio.png" alt="" width="48" height="48"><div><strong>Rocío del alba</strong>El bosque, hasta las 10:00.</div></li>
+			<li><img src="arte/ico_calabaza.png" alt="" width="48" height="48"><div><strong>Calabaza</strong>El huerto (verano, otoño, invierno).</div></li>
+			<li><img src="arte/ico_mandragora.png" alt="" width="48" height="48"><div><strong>Mandrágora</strong>El huerto (otoño, invierno, primavera).</div></li>
+			<li><img src="arte/ico_miel.png" alt="" width="48" height="48"><div><strong>Miel</strong>La granja (colmena).</div></li>
+			<li><img src="arte/ico_manzana.png" alt="" width="48" height="48"><div><strong>Manzana dorada</strong>La granja (manzano dorado).</div></li>
+			<li><img src="arte/ico_escama.png" alt="" width="48" height="48"><div><strong>Escama de carpa</strong>La granja (estanque de carpas).</div></li>
+			<li><img src="arte/ico_lana.png" alt="" width="48" height="48"><div><strong>Lana de nube</strong>La granja (oveja nube).</div></li>
+			<li><img src="arte/ico_esencia.png" alt="" width="48" height="48"><div><strong>Esencia</strong>La gruta.</div></li>
+			
+		</ul>
+	</section>
+
+	<section id="criaturas">
+		<h2>Criaturas</h2>
+		<ul class="cuadrilla">
+			<li>
+				<span class="bicho cuervo" style="background-image:url(arte/cuervo.png)" aria-hidden="true"></span>
+				<strong>Cuervo</strong>
+				<span>Trae al baúl el ingrediente que le pidas, también de noche.</span>
+				<span>Cuesta 220 monedas.</span>
+			</li>
+			<li>
+				<span class="bicho escoba" style="background-image:url(arte/escoba.png)" aria-hidden="true"></span>
+				<strong>Escoba</strong>
+				<span>Coloca pociones y prepara las recetas que ya dominas.</span>
+				<span>Cuesta 330 monedas.</span>
+			</li>
+			<li>
+				<span class="bicho golem" style="background-image:url(arte/golem.png)" aria-hidden="true"></span>
+				<strong>Gólem</strong>
+				<span>Cobra en el mostrador. Cuenta despacio, pero nadie le discute.</span>
+				<span>Cuesta 850 monedas.</span>
+			</li>
+			<li>
+				<span class="bicho fantasma" style="background-image:url(arte/fantasma.png)" aria-hidden="true"></span>
+				<strong>Fantasma</strong>
+				<span>Remueve en el primer brillo de cada cocción. El segundo es tuyo.</span>
+				<span>Cuesta 1.250 monedas.</span>
+			</li>
+			<li>
+				<span class="bicho sapo" style="background-image:url(arte/sapo.png)" aria-hidden="true"></span>
+				<strong>Sapo</strong>
+				<span>Riega los bancales y cosecha al baúl. Qué se planta lo decides tú.</span>
+				<span>Cuesta 600 monedas.</span>
+			</li>
+			
+		</ul>
+	</section>
+
+	<section id="estaciones">
+		<h2>Estaciones</h2>
+		<p>Cada estación dura 7 días. Cambia lo que crece, lo que te piden y lo que puedes plantar.</p>
+		<div class="vistas">
+			<figure data-nombre="Primavera" data-icono="arte/ico_primavera.png"><img src="capturas/es/bosque_huerto_despejado.webp" alt="El bosque del juego en esta estación: Primavera" width="1440" height="810" loading="lazy"><figcaption><b>Abunda:</b> Flor azul, Rocío del alba. <b>Escasea:</b> Mora. <b>Piden más:</b> Poción curativa, Poción de amor, Poción de labia.</figcaption></figure>
+			<figure data-nombre="Verano" data-icono="arte/ico_verano.png"><img src="capturas/es/bosque_huerto_verano.webp" alt="El bosque del juego en esta estación: Verano" width="1440" height="810" loading="lazy"><figcaption><b>Abunda:</b> Mora, Flor azul. <b>Escasea:</b> Seta parda, Rocío del alba. <b>Piden más:</b> Poción de suerte, Poción invisible, Poción de buceo.</figcaption></figure>
+			<figure data-nombre="Otoño" data-icono="arte/ico_otono.png"><img src="capturas/es/bosque_huerto_otono.webp" alt="El bosque del juego en esta estación: Otoño" width="1440" height="810" loading="lazy"><figcaption><b>Abunda:</b> Seta parda, Raíz roja, Mora. <b>Escasea:</b> Flor azul. <b>Piden más:</b> Poción de sueño, Poción de valor, Poción de juventud.</figcaption></figure>
+			<figure data-nombre="Invierno" data-icono="arte/ico_invierno.png"><img src="capturas/es/bosque_huerto_invierno.webp" alt="El bosque del juego en esta estación: Invierno" width="1440" height="810" loading="lazy"><figcaption><b>Abunda:</b> Cristal, Hierba de luna. <b>Escasea:</b> Seta parda, Flor azul, Mora. <b>Piden más:</b> Poción de vigor, Poción de luz, Poción de abrigo, Poción arcana, Poción de vuelo.</figcaption></figure>
+			
+		</div>
+	</section>
+
+	<section id="lugares">
+		<h2>Los alrededores</h2>
+		<div class="mapa">
+			<img src="arte/mapa.png" alt="Mapa: la tienda en el centro, la granja a la izquierda, el huerto y el bosque debajo y la gruta al otro lado del río." width="714" height="480" loading="lazy">
+			<dl>
+				<dt>La tienda</dt><dd>Calderos, estantería y una cama que casi nunca usas.</dd>
+				<dt>La granja</dt><dd>Por la puerta de la izquierda. Lo que da va solo al baúl.</dd>
+				<dt>El huerto</dt><dd>Los bancales, a la salida de la tienda. Riégalos cada día.</dd>
+				<dt>El bosque</dt><dd>Sal por la puerta de abajo. Cambia con la hora y con la estación.</dd>
+				<dt>La gruta</dt><dd>Entre las rocas del bosque. Lleva pociones: dentro hay quien muerde.</dd>
+				
+			</dl>
+		</div>
+		<div class="vistas">
+			<figure data-nombre="La granja"><img src="capturas/es/granja_llena.webp" alt="La granja" width="1440" height="810" loading="lazy"></figure>
+			<figure data-nombre="El bosque de noche"><img src="capturas/es/bosque_luciernagas.webp" alt="El bosque de noche" width="1440" height="810" loading="lazy"></figure>
+			<figure data-nombre="La gruta"><img src="capturas/es/gruta_sala_3.webp" alt="La gruta" width="1440" height="810" loading="lazy"></figure>
+		</div>
+	</section>
+
+	<section class="tablero hoja" id="controles">
+		<h2>Controles</h2>
+		<p>Se pueden cambiar en las opciones. Los botones son los de un mando de Xbox.</p>
+		<div class="tabla" tabindex="0" role="region" aria-label="Controles">
+		<table>
+			<thead><tr><th scope="col">Acción</th><th scope="col">Tecla</th><th scope="col">Mando</th></tr></thead>
+			<tbody>
+			<tr><th scope="row">Andar</th><td><kbd>W A S D</kbd></td><td>Palanca izquierda</td></tr>
+			<tr><th scope="row">Usar y aceptar</th><td><kbd>E</kbd></td><td>A</td></tr>
+			<tr><th scope="row">Mochila</th><td><kbd>I</kbd></td><td>Y</td></tr>
+			<tr><th scope="row">Recetas</th><td><kbd>C</kbd></td><td>—</td></tr>
+			<tr><th scope="row">Mapa</th><td><kbd>M</kbd></td><td>Back</td></tr>
+			<tr><th scope="row">Diario</th><td><kbd>L</kbd></td><td>—</td></tr>
+			<tr><th scope="row">Criaturas</th><td><kbd>B</kbd></td><td>—</td></tr>
+			<tr><th scope="row">Cuentas</th><td><kbd>N</kbd></td><td>—</td></tr>
+			<tr><th scope="row">Lanzar magia</th><td><kbd>J</kbd></td><td>X</td></tr>
+			<tr><th scope="row">Cambiar de magia</th><td><kbd>Q</kbd></td><td>RB</td></tr>
+			<tr><th scope="row">Beber poción curativa</th><td><kbd>R</kbd></td><td>LB</td></tr>
+			<tr><th scope="row">Beber poción de vigor</th><td><kbd>F</kbd></td><td>LT</td></tr>
+			
+			</tbody>
+		</table>
+		</div>
+	</section>
+</div>
+
+</main>
+<footer class="pie">
+	<p>El arte, la música y los sonidos se generan con código. Hecho con Godot por samarober.</p>
+	<p><a href="https://github.com/samarober/tienda-del-brujo-descargas">Descargas en GitHub</a></p>
+</footer>
+<script src="vistas.js?v=7d8db5e0" defer></script>
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Warlock&apos;s Shop, a potion game for Windows</title>
+<meta name="description" content="Gather ingredients, stir the cauldron and sell potions until a raven, a broom and a golem do it for you.">
+<link rel="canonical" href="https://samarober.github.io/tienda-del-brujo-descargas/en/index.html">
+<link rel="alternate" hreflang="en" href="https://samarober.github.io/tienda-del-brujo-descargas/en/index.html">
+<link rel="alternate" hreflang="es" href="https://samarober.github.io/tienda-del-brujo-descargas/index.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="The Warlock&apos;s Shop, a potion game for Windows">
+<meta property="og:description" content="Gather ingredients, stir the cauldron and sell potions until a raven, a broom and a golem do it for you.">
+<meta property="og:url" content="https://samarober.github.io/tienda-del-brujo-descargas/en/index.html">
+<meta property="og:image" content="https://samarober.github.io/tienda-del-brujo-descargas/compartir_en.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#43292b">
+<link rel="icon" href="../icono.png">
+<link rel="preload" href="../fuente.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="../estilo.css?v=7d8db5e0">
+</head>
+<body>
+<a class="saltar" href="#contenido">Skip to content</a>
+<header class="barra">
+	<nav aria-label="Pages">
+		<a href="index.html">The game</a>
+		<a href="guide.html">Guide</a>
+		<a href="changelog.html">What&apos;s new</a>
+		<a href="index.html#instalar">Install</a>
+		<a class="idioma" href="../index.html" hreflang="es" lang="es">Español</a>
+	</nav>
+</header>
+<main id="contenido">
+<section class="portada" data-arte="../arte/">
+	<canvas class="paisaje" width="480" height="270" aria-hidden="true"></canvas>
+	<div class="portada-dentro">
+		<h1><img src="../arte/ui_logo_en.png" alt="The Warlock&apos;s Shop" width="400" height="218"></h1>
+		<div class="tablero entrada">
+			<p>You run a potion shop in a village where nobody admits to believing in magic. Pick mushrooms, stir the cauldron and sell. In time, a raven, a broom and a golem will do it for you.</p>
+			<a class="boton magia" href="https://github.com/samarober/tienda-del-brujo-descargas/releases/latest/download/TiendaDelBrujo.exe">Download for Windows</a>
+			<p class="menudo">Free. Version 0.2.0, 26 December 2026.</p>
+			<p class="menudo otro-sistema" hidden>It only runs on Windows 10 and 11. Open this page on a computer.</p>
+		</div>
+	</div>
+</section>
+
+<section class="caldero-seccion ancho" aria-labelledby="caldero" data-arte="../arte/"
+	data-vacio="The cauldron is empty." data-dentro="In the cauldron:" data-falta="Smells good. It still needs something." data-listo="That&apos;s a recipe. Give it a stir."
+	data-mal="That isn&apos;t a recipe. Judging by the smell, better empty it." data-lleno="It&apos;s full, and that isn&apos;t a recipe. Judging by the smell, better empty it." data-precio="Sells for about {n} coins.">
+	<div class="tablero mesa">
+		<div class="fogon">
+			<canvas id="olla" width="72" height="80" aria-hidden="true"></canvas>
+		</div>
+		<div class="mezcla">
+			<h2 id="caldero">Brew a potion</h2>
+			<p>These are the 14 real recipes from the game. Drop ingredients into the cauldron and stir.</p>
+			<noscript><p>The cauldron needs JavaScript. The recipes are in the guide too.</p></noscript>
+			<div class="manejo" hidden>
+			<div class="casillas" role="group" aria-label="Ingredients">
+				<button type="button" class="casilla" data-id="seta" aria-label="Brown mushroom" title="Brown mushroom"><img src="../arte/ico_seta.png" alt="" width="32" height="32"></button>
+				<button type="button" class="casilla" data-id="raiz" aria-label="Red root" title="Red root"><img src="../arte/ico_raiz.png" alt="" width="32" height="32"></button>
+				<button type="button" class="casilla" data-id="flor" aria-label="Blue flower" title="Blue flower"><img src="../arte/ico_flor.png" alt="" width="32" height="32"></button>
+				<button type="button" class="casilla" data-id="cristal" aria-label="Crystal" title="Crystal"><img src="../arte/ico_cristal.png" alt="" width="32" height="32"></button>
+				<button type="button" class="casilla" data-id="luna" aria-label="Moonweed" title="Moonweed"><img src="../arte/ico_luna.png" alt="" width="32" height="32"></button>
+				<button type="button" class="casilla" data-id="mora" aria-label="Blackberry" title="Blackberry"><img src="../arte/ico_mora.png" alt="" width="32" height="32"></button>
+				<button type="button" class="casilla" data-id="rocio" aria-label="Morning dew" title="Morning dew"><img src="../arte/ico_rocio.png" alt="" width="32" height="32"></button>
+				<button type="button" class="casilla" data-id="calabaza" aria-label="Pumpkin" title="Pumpkin"><img src="../arte/ico_calabaza.png" alt="" width="32" height="32"></button>
+				<button type="button" class="casilla" data-id="mandragora" aria-label="Mandrake" title="Mandrake"><img src="../arte/ico_mandragora.png" alt="" width="32" height="32"></button>
+				<button type="button" class="casilla" data-id="miel" aria-label="Honey" title="Honey"><img src="../arte/ico_miel.png" alt="" width="32" height="32"></button>
+				<button type="button" class="casilla" data-id="manzana" aria-label="Golden apple" title="Golden apple"><img src="../arte/ico_manzana.png" alt="" width="32" height="32"></button>
+				<button type="button" class="casilla" data-id="escama" aria-label="Carp scale" title="Carp scale"><img src="../arte/ico_escama.png" alt="" width="32" height="32"></button>
+				<button type="button" class="casilla" data-id="lana" aria-label="Cloud wool" title="Cloud wool"><img src="../arte/ico_lana.png" alt="" width="32" height="32"></button>
+				<button type="button" class="casilla" data-id="esencia" aria-label="Essence" title="Essence"><img src="../arte/ico_esencia.png" alt="" width="32" height="32"></button>
+				
+			</div>
+			<p class="dentro" aria-live="polite"></p>
+			<div class="botones">
+				<button type="button" class="boton magia" id="remover">Stir</button>
+				<button type="button" class="boton" id="vaciar">Empty</button>
+				<button type="button" class="boton" id="pista">Give me a recipe</button>
+			</div>
+			</div>
+		</div>
+	</div>
+	<script type="application/json" id="recetas">[{"color":"#e0605a","id":"curativa","lleva":{"raiz":1.0,"seta":1.0},"nombre":"Healing potion","precio":"12","texto":""},{"color":"#86b866","id":"vigor","lleva":{"flor":1.0,"raiz":1.0},"nombre":"Vigour potion","precio":"20","texto":"Peasants and soldiers ask for it a lot."},{"color":"#f7d25c","id":"luz","lleva":{"cristal":1.0,"seta":1.0},"nombre":"Light potion","precio":"22","texto":"For soldiers who are afraid of the dark."},{"color":"#9a68c4","id":"sueno","lleva":{"flor":1.0,"luna":2.0},"nombre":"Sleep potion","precio":"58","texto":"Nobles pay fortunes for a good night's sleep."},{"color":"#e8923a","id":"valor","lleva":{"mora":2.0,"raiz":1.0},"nombre":"Courage potion","precio":"70","texto":"Takes the soldiers' fear away. The captain's too."},{"color":"#8fd3e0","id":"suerte","lleva":{"flor":1.0,"mora":1.0,"rocio":1.0},"nombre":"Luck potion","precio":"88","texto":"It needs dew, which is only found before 10:00."},{"color":"#f6ead0","id":"invisible","lleva":{"cristal":1.0,"luna":1.0,"rocio":2.0},"nombre":"Invisible potion","precio":"118","texto":"Nobody has ever seen it, but they swear it works. It needs dew."},{"color":"#b98353","id":"abrigo","lleva":{"calabaza":2.0,"seta":1.0},"nombre":"Cosy potion","precio":"80","texto":"Drink it hot and stay warm until May. It needs pumpkin, which only grows in plots."},{"color":"#f0a0b8","id":"amor","lleva":{"flor":1.0,"mandragora":1.0,"mora":1.0},"nombre":"Love potion","precio":"145","texto":"It forces nobody, but it helps a lot. It needs mandrake, which only grows in plots."},{"color":"#e3c08a","id":"labia","lleva":{"flor":1.0,"miel":2.0},"nombre":"Smooth-talk potion","precio":"130","texto":"A honey recipe. Persuades anyone, including the drinker."},{"color":"#f0b896","id":"juventud","lleva":{"luna":1.0,"manzana":2.0},"nombre":"Youth potion","precio":"155","texto":"A golden apple recipe. Takes off years and a few excuses."},{"color":"#3b78a6","id":"buceo","lleva":{"escama":2.0,"rocio":1.0},"nombre":"Diving potion","precio":"185","texto":"A carp scale recipe. For those who would rather not come up for air."},{"color":"#e4edf5","id":"vuelo","lleva":{"cristal":1.0,"lana":2.0,"miel":1.0},"nombre":"Flying potion","precio":"250","texto":"A cloud wool and honey recipe. The dearest one. Landing sold separately."},{"color":"#9a68c4","id":"arcana","lleva":{"esencia":3.0,"rocio":1.0},"nombre":"Arcane potion","precio":"170","texto":"Tastes like lightning. Made with cave essence; if you drink it, it restores life and mana."}]</script>
+</section>
+
+<section class="ancho" aria-labelledby="crecer">
+	<div class="intro">
+		<h2 id="crecer">You start by stirring. You end up watching.</h2>
+		<p>On the first day you do everything yourself. Once you have brewed a potion 10 times, the broom can make it alone, and the shop starts to grow. This is the same shop at four moments.</p>
+	</div>
+	<div class="vistas">
+		<figure data-nombre="Day 1"><img src="../capturas/en/tienda_primer_dia.webp" alt="Inside the shop: One cauldron, an empty shelf and a closed shop." width="1440" height="810" loading="lazy"><figcaption>One cauldron, an empty shelf and a closed shop.</figcaption></figure>
+		<figure data-nombre="Day 20"><img src="../capturas/en/tienda_ampliada_0.webp" alt="Inside the shop: Two cauldrons, a full shelf and a golem at the counter." width="1440" height="810" loading="lazy"><figcaption>Two cauldrons, a full shelf and a golem at the counter.</figcaption></figure>
+		<figure data-nombre="Day 32"><img src="../capturas/en/tienda_ampliada_2.webp" alt="Inside the shop: Four cauldrons, two counters and brooms sharing the work." width="1440" height="810" loading="lazy"><figcaption>Four cauldrons, two counters and brooms sharing the work.</figcaption></figure>
+		<figure data-nombre="Day 38" data-elegida><img src="../capturas/en/tienda_ampliada_3.webp" alt="Inside the shop: Stone floor, a telescope and time to look through it." width="1440" height="810" loading="lazy"><figcaption>Stone floor, a telescope and time to look through it.</figcaption></figure>
+	</div>
+	<h3>Who works for you</h3>
+	<ul class="cuadrilla">
+		<li>
+			<span class="bicho cuervo" style="background-image:url(../arte/cuervo.png)" aria-hidden="true"></span>
+			<strong>Raven</strong>
+			<span>Brings the ingredient you ask for to the chest, even at night.</span>
+		</li>
+		<li>
+			<span class="bicho escoba" style="background-image:url(../arte/escoba.png)" aria-hidden="true"></span>
+			<strong>Broom</strong>
+			<span>Shelves potions and brews the recipes you have mastered.</span>
+		</li>
+		<li>
+			<span class="bicho golem" style="background-image:url(../arte/golem.png)" aria-hidden="true"></span>
+			<strong>Golem</strong>
+			<span>Charges at the counter. It counts slowly, but nobody argues.</span>
+		</li>
+		<li>
+			<span class="bicho fantasma" style="background-image:url(../arte/fantasma.png)" aria-hidden="true"></span>
+			<strong>Ghost</strong>
+			<span>Stirs at the first glow of every brew. The second one is yours.</span>
+		</li>
+		<li>
+			<span class="bicho sapo" style="background-image:url(../arte/sapo.png)" aria-hidden="true"></span>
+			<strong>Toad</strong>
+			<span>Waters the plots and harvests into the chest. You decide what to plant.</span>
+		</li>
+		
+	</ul>
+</section>
+
+<section class="ancho" aria-labelledby="estaciones">
+	<div class="intro">
+		<h2 id="estaciones">One forest with four seasons</h2>
+		<p>Each season lasts 7 days. It changes what grows, what people ask for and what you can plant.</p>
+	</div>
+	<div class="vistas">
+		<figure data-nombre="Spring" data-icono="../arte/ico_primavera.png"><img src="../capturas/en/bosque_huerto_despejado.webp" alt="The game&apos;s forest in this season: Spring" width="1440" height="810" loading="lazy"><figcaption><b>Plenty of:</b> Blue flower, Morning dew. <b>In demand:</b> Healing potion, Love potion, Smooth-talk potion.</figcaption></figure>
+		<figure data-nombre="Summer" data-icono="../arte/ico_verano.png"><img src="../capturas/en/bosque_huerto_verano.webp" alt="The game&apos;s forest in this season: Summer" width="1440" height="810" loading="lazy"><figcaption><b>Plenty of:</b> Blackberry, Blue flower. <b>In demand:</b> Luck potion, Invisible potion, Diving potion.</figcaption></figure>
+		<figure data-nombre="Autumn" data-icono="../arte/ico_otono.png"><img src="../capturas/en/bosque_huerto_otono.webp" alt="The game&apos;s forest in this season: Autumn" width="1440" height="810" loading="lazy"><figcaption><b>Plenty of:</b> Brown mushroom, Red root, Blackberry. <b>In demand:</b> Sleep potion, Courage potion, Youth potion.</figcaption></figure>
+		<figure data-nombre="Winter" data-icono="../arte/ico_invierno.png"><img src="../capturas/en/bosque_huerto_invierno.webp" alt="The game&apos;s forest in this season: Winter" width="1440" height="810" loading="lazy"><figcaption><b>Plenty of:</b> Crystal, Moonweed. <b>In demand:</b> Vigour potion, Light potion, Cosy potion, Arcane potion, Flying potion.</figcaption></figure>
+		
+	</div>
+	<p><a href="guide.html">See the full guide</a></p>
+</section>
+
+<section class="ancho dos" id="instalar">
+	<div>
+		<h2>How to install it</h2>
+		<ol class="pasos">
+			<li>Download TiendaDelBrujo.exe and open it. It is 131 KB.</li>
+			<li>If you see “Windows protected your PC”, click “More info”, then “Run anyway”. It appears because the program isn&apos;t signed.</li>
+			<li>Click “Install”. It downloads the game, about 42 MB, and then you can click “Play”.</li>
+		</ol>
+		<a class="boton magia" href="https://github.com/samarober/tienda-del-brujo-descargas/releases/latest/download/TiendaDelBrujo.exe">Download for Windows</a>
+		<div class="dudas">
+			<details><summary>What you need</summary><p>Windows 10 or 11, 64-bit, and about 200 MB free to install it. Once installed it takes up 107 MB. No administrator rights needed. Play with a keyboard or a controller.</p></details>
+			<details><summary>How updates work</summary><p>When you open it, the program checks for a new version and tells you what changed. It downloads only what is different and never touches your saved game. You can play offline too.</p></details>
+			<details><summary>Windows or my antivirus won&apos;t let me open it</summary><p>Smart App Control, on some Windows 11 computers, allows no exceptions for a single program. Don&apos;t turn it off, or your antivirus, just for a game. Tell whoever sent you the link.</p></details>
+			<details><summary>What data it keeps</summary><p>This is a test version: it writes what you do in the game, such as which menus you open or what you buy, to a file on your computer. The installer writes its errors to diario.txt, which may include your Windows user name. Nothing is sent to anyone.</p></details>
+			<details><summary>How to remove it</summary><p>With the game closed, press Windows + R, type %LOCALAPPDATA% and delete the TiendaDelBrujo folder. Delete the shortcuts on the desktop and in the Start menu too. Your saved game and the activity file stay, in case you come back. They are in %APPDATA%\Godot\app_userdata\Tienda del Brujo (pruebas).</p></details>
+			<details><summary>Check that the download is genuine</summary><p>This is the SHA-256 of TiendaDelBrujo.exe:</p><code>2e1c12a170973dfb7d941cc4d7b53a2f2d873f40a5b648b1f48e220ab166ffa6</code></details>
+		</div>
+	</div>
+	<div class="tablero hoja">
+		<h2>What&apos;s new in 0.2.0</h2>
+		<p class="menudo">26 December 2026</p>
+		<ul>
+			<li>New music, and every sound made again.</li>
+			<li>The scenery, the shop and the characters, all redrawn.</li>
+			<li>A notebook with your backpack, recipes, map and diary.</li>
+			<li>The controller vibrates, and you can change keys and buttons.</li>
+			<li>The weather changes every day. In winter you leave footprints.</li>
+			
+		</ul>
+		<p><a href="changelog.html">See every version</a></p>
+	</div>
+</section>
+
+</main>
+<footer class="pie">
+	<p>The art, music and sounds are generated with code. Made with Godot by samarober.</p>
+	<p><a href="https://github.com/samarober/tienda-del-brujo-descargas">Downloads on GitHub</a></p>
+</footer>
+<script src="../portada.js?v=7d8db5e0" defer></script>
+<script src="../caldero.js?v=7d8db5e0" defer></script>
+<script src="../vistas.js?v=7d8db5e0" defer></script>
+</body>
+</html>

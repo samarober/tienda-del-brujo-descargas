@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tienda del Brujo, un juego de pociones para Windows</title>
+<meta name="description" content="Recoge ingredientes, remueve el caldero y vende pociones hasta que un cuervo, una escoba y un gólem lo hagan por ti.">
+<link rel="canonical" href="https://samarober.github.io/tienda-del-brujo-descargas/index.html">
+<link rel="alternate" hreflang="es" href="https://samarober.github.io/tienda-del-brujo-descargas/index.html">
+<link rel="alternate" hreflang="en" href="https://samarober.github.io/tienda-del-brujo-descargas/en/index.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Tienda del Brujo, un juego de pociones para Windows">
+<meta property="og:description" content="Recoge ingredientes, remueve el caldero y vende pociones hasta que un cuervo, una escoba y un gólem lo hagan por ti.">
+<meta property="og:url" content="https://samarober.github.io/tienda-del-brujo-descargas/index.html">
+<meta property="og:image" content="https://samarober.github.io/tienda-del-brujo-descargas/compartir_es.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#43292b">
+<link rel="icon" href="icono.png">
+<link rel="preload" href="fuente.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="estilo.css?v=7d8db5e0">
+</head>
+<body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="barra">
+	<nav aria-label="Páginas">
+		<a href="index.html">El juego</a>
+		<a href="guia.html">Guía</a>
+		<a href="novedades.html">Novedades</a>
+		<a href="index.html#instalar">Instalar</a>
+		<a class="idioma" href="en/index.html" hreflang="en" lang="en">English</a>
+	</nav>
+</header>
+<main id="contenido">
+<section class="portada" data-arte="arte/">
+	<canvas class="paisaje" width="480" height="270" aria-hidden="true"></canvas>
+	<div class="portada-dentro">
+		<h1><img src="arte/ui_logo_es.png" alt="Tienda del Brujo" width="400" height="218"></h1>
+		<div class="tablero entrada">
+			<p>Tienes una tienda de pociones en un pueblo donde nadie reconoce que cree en la magia. Recoge setas, remueve el caldero y vende. Con el tiempo, un cuervo, una escoba y un gólem lo harán por ti.</p>
+			<a class="boton magia" href="https://github.com/samarober/tienda-del-brujo-descargas/releases/latest/download/TiendaDelBrujo.exe">Descargar para Windows</a>
+			<p class="menudo">Gratis. Versión 0.2.0, del 26 de diciembre de 2026.</p>
+			<p class="menudo otro-sistema" hidden>Solo funciona en Windows 10 y 11. Ábrelo desde un ordenador.</p>
+		</div>
+	</div>
+</section>
+
+<section class="caldero-seccion ancho" aria-labelledby="caldero" data-arte="arte/"
+	data-vacio="El caldero está vacío." data-dentro="Dentro hay:" data-falta="Huele bien. Todavía le falta algo." data-listo="Esto ya es una receta. Remueve."
+	data-mal="Esto no es ninguna receta. Por el olor, mejor vaciarlo." data-lleno="No cabe nada más y esto no es ninguna receta. Por el olor, mejor vaciarlo." data-precio="Se vende por unas {n} monedas.">
+	<div class="tablero mesa">
+		<div class="fogon">
+			<canvas id="olla" width="72" height="80" aria-hidden="true"></canvas>
+		</div>
+		<div class="mezcla">
+			<h2 id="caldero">Prepara una poción</h2>
+			<p>Son las 14 recetas de verdad del juego. Echa ingredientes al caldero y remueve.</p>
+			<noscript><p>Para usar el caldero hace falta JavaScript. Las recetas están también en la guía.</p></noscript>
+			<div class="manejo" hidden>
+			<div class="casillas" role="group" aria-label="Ingredientes">
+				<button type="button" class="casilla" data-id="seta" aria-label="Seta parda" title="Seta parda"><img src="arte/ico_seta.png" alt="" width="32" height="32"></button>
+				<button type="button" class="casilla" data-id="raiz" aria-label="Raíz roja" title="Raíz roja"><img src="arte/ico_raiz.png" alt="" width="32" height="32"></button>
+				<button type="button" class="casilla" data-id="flor" aria-label="Flor azul" title="Flor azul"><img src="arte/ico_flor.png" alt="" width="32" height="32"></button>
+				<button type="button" class="casilla" data-id="cristal" aria-label="Cristal" title="Cristal"><img src="arte/ico_cristal.png" alt="" width="32" height="32"></button>
+				<button type="button" class="casilla" data-id="luna" aria-label="Hierba de luna" title="Hierba de luna"><img src="arte/ico_luna.png" alt="" width="32" height="32"></button>
+				<button type="button" class="casilla" data-id="mora" aria-label="Mora" title="Mora"><img src="arte/ico_mora.png" alt="" width="32" height="32"></button>
+				<button type="button" class="casilla" data-id="rocio" aria-label="Rocío del alba" title="Rocío del alba"><img src="arte/ico_rocio.png" alt="" width="32" height="32"></button>
+				<button type="button" class="casilla" data-id="calabaza" aria-label="Calabaza" title="Calabaza"><img src="arte/ico_calabaza.png" alt="" width="32" height="32"></button>
+				<button type="button" class="casilla" data-id="mandragora" aria-label="Mandrágora" title="Mandrágora"><img src="arte/ico_mandragora.png" alt="" width="32" height="32"></button>
+				<button type="button" class="casilla" data-id="miel" aria-label="Miel" title="Miel"><img src="arte/ico_miel.png" alt="" width="32" height="32"></button>
+				<button type="button" class="casilla" data-id="manzana" aria-label="Manzana dorada" title="Manzana dorada"><img src="arte/ico_manzana.png" alt="" width="32" height="32"></button>
+				<button type="button" class="casilla" data-id="escama" aria-label="Escama de carpa" title="Escama de carpa"><img src="arte/ico_escama.png" alt="" width="32" height="32"></button>
+				<button type="button" class="casilla" data-id="lana" aria-label="Lana de nube" title="Lana de nube"><img src="arte/ico_lana.png" alt="" width="32" height="32"></button>
+				<button type="button" class="casilla" data-id="esencia" aria-label="Esencia" title="Esencia"><img src="arte/ico_esencia.png" alt="" width="32" height="32"></button>
+				
+			</div>
+			<p class="dentro" aria-live="polite"></p>
+			<div class="botones">
+				<button type="button" class="boton magia" id="remover">Remover</button>
+				<button type="button" class="boton" id="vaciar">Vaciar</button>
+				<button type="button" class="boton" id="pista">Dame una receta</button>
+			</div>
+			</div>
+		</div>
+	</div>
+	<script type="application/json" id="recetas">[{"color":"#e0605a","id":"curativa","lleva":{"raiz":1.0,"seta":1.0},"nombre":"Poción curativa","precio":"12","texto":""},{"color":"#86b866","id":"vigor","lleva":{"flor":1.0,"raiz":1.0},"nombre":"Poción de vigor","precio":"20","texto":"Los campesinos y los soldados la piden mucho."},{"color":"#f7d25c","id":"luz","lleva":{"cristal":1.0,"seta":1.0},"nombre":"Poción de luz","precio":"22","texto":"Para soldados con miedo a la oscuridad."},{"color":"#9a68c4","id":"sueno","lleva":{"flor":1.0,"luna":2.0},"nombre":"Poción de sueño","precio":"58","texto":"Los nobles pagan fortunas por dormir."},{"color":"#e8923a","id":"valor","lleva":{"mora":2.0,"raiz":1.0},"nombre":"Poción de valor","precio":"70","texto":"Quita el miedo a los soldados. Al capitán también."},{"color":"#8fd3e0","id":"suerte","lleva":{"flor":1.0,"mora":1.0,"rocio":1.0},"nombre":"Poción de suerte","precio":"88","texto":"Lleva rocío, que solo se encuentra antes de las 10:00."},{"color":"#f6ead0","id":"invisible","lleva":{"cristal":1.0,"luna":1.0,"rocio":2.0},"nombre":"Poción invisible","precio":"118","texto":"Nadie la ha visto, pero todos juran que funciona. Lleva rocío."},{"color":"#b98353","id":"abrigo","lleva":{"calabaza":2.0,"seta":1.0},"nombre":"Poción de abrigo","precio":"80","texto":"Se bebe caliente y quita el frío hasta mayo. Lleva calabaza, que solo se cultiva."},{"color":"#f0a0b8","id":"amor","lleva":{"flor":1.0,"mandragora":1.0,"mora":1.0},"nombre":"Poción de amor","precio":"145","texto":"No obliga a nadie, pero anima mucho. Lleva mandrágora, que solo se cultiva."},{"color":"#e3c08a","id":"labia","lleva":{"flor":1.0,"miel":2.0},"nombre":"Poción de labia","precio":"130","texto":"Receta con miel. Convence a cualquiera, incluso a quien la bebe."},{"color":"#f0b896","id":"juventud","lleva":{"luna":1.0,"manzana":2.0},"nombre":"Poción de juventud","precio":"155","texto":"Receta con manzanas doradas. Quita años y alguna excusa."},{"color":"#3b78a6","id":"buceo","lleva":{"escama":2.0,"rocio":1.0},"nombre":"Poción de buceo","precio":"185","texto":"Receta con escamas de carpa. Para quien prefiere no salir a respirar."},{"color":"#e4edf5","id":"vuelo","lleva":{"cristal":1.0,"lana":2.0,"miel":1.0},"nombre":"Poción de vuelo","precio":"250","texto":"Receta con lana de nube y miel. La más cara. Bajar va aparte."},{"color":"#9a68c4","id":"arcana","lleva":{"esencia":3.0,"rocio":1.0},"nombre":"Poción arcana","precio":"170","texto":"Sabe a relámpago. Lleva esencia de la gruta y, si la bebes tú, da vida y maná."}]</script>
+</section>
+
+<section class="ancho" aria-labelledby="crecer">
+	<div class="intro">
+		<h2 id="crecer">Empiezas removiendo. Acabas mirando.</h2>
+		<p>El primer día lo haces todo tú. Cuando has preparado una poción 10 veces, la escoba ya sabe hacerla sola, y la tienda empieza a crecer. Es la misma tienda, en cuatro momentos.</p>
+	</div>
+	<div class="vistas">
+		<figure data-nombre="Día 1"><img src="capturas/es/tienda_primer_dia.webp" alt="La tienda por dentro: Un caldero, una estantería vacía y la tienda cerrada." width="1440" height="810" loading="lazy"><figcaption>Un caldero, una estantería vacía y la tienda cerrada.</figcaption></figure>
+		<figure data-nombre="Día 20"><img src="capturas/es/tienda_ampliada_0.webp" alt="La tienda por dentro: Dos calderos, la estantería llena y un gólem en el mostrador." width="1440" height="810" loading="lazy"><figcaption>Dos calderos, la estantería llena y un gólem en el mostrador.</figcaption></figure>
+		<figure data-nombre="Día 32"><img src="capturas/es/tienda_ampliada_2.webp" alt="La tienda por dentro: Cuatro calderos, dos mostradores y escobas que se reparten el trabajo." width="1440" height="810" loading="lazy"><figcaption>Cuatro calderos, dos mostradores y escobas que se reparten el trabajo.</figcaption></figure>
+		<figure data-nombre="Día 38" data-elegida><img src="capturas/es/tienda_ampliada_3.webp" alt="La tienda por dentro: Suelo de piedra, telescopio y tiempo para mirar." width="1440" height="810" loading="lazy"><figcaption>Suelo de piedra, telescopio y tiempo para mirar.</figcaption></figure>
+	</div>
+	<h3>Quién trabaja para ti</h3>
+	<ul class="cuadrilla">
+		<li>
+			<span class="bicho cuervo" style="background-image:url(arte/cuervo.png)" aria-hidden="true"></span>
+			<strong>Cuervo</strong>
+			<span>Trae al baúl el ingrediente que le pidas, también de noche.</span>
+		</li>
+		<li>
+			<span class="bicho escoba" style="background-image:url(arte/escoba.png)" aria-hidden="true"></span>
+			<strong>Escoba</strong>
+			<span>Coloca pociones y prepara las recetas que ya dominas.</span>
+		</li>
+		<li>
+			<span class="bicho golem" style="background-image:url(arte/golem.png)" aria-hidden="true"></span>
+			<strong>Gólem</strong>
+			<span>Cobra en el mostrador. Cuenta despacio, pero nadie le discute.</span>
+		</li>
+		<li>
+			<span class="bicho fantasma" style="background-image:url(arte/fantasma.png)" aria-hidden="true"></span>
+			<strong>Fantasma</strong>
+			<span>Remueve en el primer brillo de cada cocción. El segundo es tuyo.</span>
+		</li>
+		<li>
+			<span class="bicho sapo" style="background-image:url(arte/sapo.png)" aria-hidden="true"></span>
+			<strong>Sapo</strong>
+			<span>Riega los bancales y cosecha al baúl. Qué se planta lo decides tú.</span>
+		</li>
+		
+	</ul>
+</section>
+
+<section class="ancho" aria-labelledby="estaciones">
+	<div class="intro">
+		<h2 id="estaciones">Un bosque con cuatro estaciones</h2>
+		<p>Cada estación dura 7 días. Cambia lo que crece, lo que te piden y lo que puedes plantar.</p>
+	</div>
+	<div class="vistas">
+		<figure data-nombre="Primavera" data-icono="arte/ico_primavera.png"><img src="capturas/es/bosque_huerto_despejado.webp" alt="El bosque del juego en esta estación: Primavera" width="1440" height="810" loading="lazy"><figcaption><b>Abunda:</b> Flor azul, Rocío del alba. <b>Piden más:</b> Poción curativa, Poción de amor, Poción de labia.</figcaption></figure>
+		<figure data-nombre="Verano" data-icono="arte/ico_verano.png"><img src="capturas/es/bosque_huerto_verano.webp" alt="El bosque del juego en esta estación: Verano" width="1440" height="810" loading="lazy"><figcaption><b>Abunda:</b> Mora, Flor azul. <b>Piden más:</b> Poción de suerte, Poción invisible, Poción de buceo.</figcaption></figure>
+		<figure data-nombre="Otoño" data-icono="arte/ico_otono.png"><img src="capturas/es/bosque_huerto_otono.webp" alt="El bosque del juego en esta estación: Otoño" width="1440" height="810" loading="lazy"><figcaption><b>Abunda:</b> Seta parda, Raíz roja, Mora. <b>Piden más:</b> Poción de sueño, Poción de valor, Poción de juventud.</figcaption></figure>
+		<figure data-nombre="Invierno" data-icono="arte/ico_invierno.png"><img src="capturas/es/bosque_huerto_invierno.webp" alt="El bosque del juego en esta estación: Invierno" width="1440" height="810" loading="lazy"><figcaption><b>Abunda:</b> Cristal, Hierba de luna. <b>Piden más:</b> Poción de vigor, Poción de luz, Poción de abrigo, Poción arcana, Poción de vuelo.</figcaption></figure>
+		
+	</div>
+	<p><a href="guia.html">Ver la guía completa</a></p>
+</section>
+
+<section class="ancho dos" id="instalar">
+	<div>
+		<h2>Cómo se instala</h2>
+		<ol class="pasos">
+			<li>Descarga TiendaDelBrujo.exe y ábrelo. Ocupa 131 KB.</li>
+			<li>Si sale «Windows protegió su PC», pulsa «Más información» y luego «Ejecutar de todas formas». Aparece porque el programa no está firmado.</li>
+			<li>Pulsa «Instalar». Bajará el juego, unos 42 MB, y ya podrás pulsar «Jugar».</li>
+		</ol>
+		<a class="boton magia" href="https://github.com/samarober/tienda-del-brujo-descargas/releases/latest/download/TiendaDelBrujo.exe">Descargar para Windows</a>
+		<div class="dudas">
+			<details><summary>Qué necesitas</summary><p>Windows 10 u 11 de 64 bits y unos 200 MB libres para instalarlo. Después ocupa 107. No hace falta ser administrador. Se juega con teclado o con mando.</p></details>
+			<details><summary>Cómo se actualiza</summary><p>Al abrirlo, el programa mira si hay una versión nueva y te dice qué cambia. Solo baja lo que ha cambiado y no toca tu partida. Sin internet también se puede jugar.</p></details>
+			<details><summary>Windows o el antivirus no me dejan abrirlo</summary><p>El «Control inteligente de aplicaciones» de algunos Windows 11 no admite excepciones para un solo programa. No lo desactives, ni tampoco el antivirus, solo por un juego. Díselo a quien te pasó el enlace.</p></details>
+			<details><summary>Qué datos guarda</summary><p>Es una versión de pruebas: apunta en un archivo de tu ordenador lo que haces en el juego, como qué menús abres o qué compras. El instalador apunta sus errores en diario.txt, donde puede salir tu nombre de usuario de Windows. No se envía nada a nadie.</p></details>
+			<details><summary>Cómo se quita</summary><p>Con el juego cerrado, pulsa la tecla de Windows y la R, escribe %LOCALAPPDATA% y borra la carpeta TiendaDelBrujo. Borra también los accesos directos del escritorio y del menú Inicio. Tu partida y el registro se quedan, por si vuelves. Están en %APPDATA%\Godot\app_userdata\Tienda del Brujo (pruebas).</p></details>
+			<details><summary>Comprobar que la descarga es la buena</summary><p>Este es el SHA-256 de TiendaDelBrujo.exe:</p><code>2e1c12a170973dfb7d941cc4d7b53a2f2d873f40a5b648b1f48e220ab166ffa6</code></details>
+		</div>
+	</div>
+	<div class="tablero hoja">
+		<h2>Novedades de la 0.2.0</h2>
+		<p class="menudo">26 de diciembre de 2026</p>
+		<ul>
+			<li>Música nueva y todos los sonidos rehechos.</li>
+			<li>El paisaje, la tienda y los personajes, redibujados.</li>
+			<li>Un cuaderno con tu mochila, las recetas, el mapa y el diario.</li>
+			<li>El mando vibra, y puedes cambiar las teclas y los botones.</li>
+			<li>Cada día hace un tiempo distinto. En invierno dejas huellas.</li>
+			
+		</ul>
+		<p><a href="novedades.html">Ver todas las versiones</a></p>
+	</div>
+</section>
+
+</main>
+<footer class="pie">
+	<p>El arte, la música y los sonidos se generan con código. Hecho con Godot por samarober.</p>
+	<p><a href="https://github.com/samarober/tienda-del-brujo-descargas">Descargas en GitHub</a></p>
+</footer>
+<script src="portada.js?v=7d8db5e0" defer></script>
+<script src="caldero.js?v=7d8db5e0" defer></script>
+<script src="vistas.js?v=7d8db5e0" defer></script>
+</body>
+</html>
